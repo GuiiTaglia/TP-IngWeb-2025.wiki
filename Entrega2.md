@@ -2,11 +2,11 @@
 
 **Información de usuario con permisos de administrador:**
 
-Username: administrador
+Username: profesor
 
-Email address: administrador@gmaill.com
+Email address: profesor@gmail.com
 
-Password: ucseprofesor123
+Password: ucsedar2025
 
 
 ## **Diagrama de flujo de estados de usuarios:**

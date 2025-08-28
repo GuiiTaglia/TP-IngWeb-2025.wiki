@@ -93,70 +93,55 @@ Sus desventajas:
 
 ### Identificación de usuarios:
 
-**Clases de usuarios:**
-La aplicación está pensada principalmente para personas que quieran llevar un seguimiento consciente de su bienestar físico, emocional y mental. En base a esto, se pueden distinguir las siguientes clases de usuarios:
+Usuarios: Son los usuarios que van a poder registrar su journal en todas las formas que quiera, y con las necesidades propias, puede cargar las horas de sueño, cantidad de litros de agua por día, pasos o ejercicio realizado, escribir un journal, registrar comidas, entre otras actividades. Estos usuarios buscan tener un seguimiento consciente de su bienestar físico y mental, adquirir hábitos nuevos y comparar su progreso semanal o mensualmente. 
 
-* _Usuarios organizados:_ Personas que ya utilizan alguna herramienta (agenda, apps, hojas de cálculo, etc.) para organizarse, pero buscan una opción más integral y personalizada enfocada en el bienestar.
+Administradores: Son los usuarios del sitio web con permisos para administrar el mismo, pueden agregar o eliminar features, editar en el caso de ser necesario, mantener el sitio actualizado y  manejarlo monetariamente.
 
-* _Usuarios que están comenzando a organizarse:_ Personas que sienten que necesitan mayor orden en su vida diaria y quieren empezar con una herramienta simple y amigable.
-
-* _Usuarios que buscan mejorar su salud y hábitos:_ Personas interesadas en el autocuidado y el desarrollo personal, que quieren tener una mirada más consciente sobre sus rutinas.
-
-* _Usuarios curiosos:_ Personas que no tienen una necesidad clara de organización, pero están explorando nuevas formas de mejorar su calidad de vida.
 
 **Perfiles de usuarios:** 
 
 1. _Sofía, 22 años - Estudiante universitaria de Psicología_
 
-Sofía cursa materias muy demandantes y, al mismo tiempo, trabaja medio tiempo. Le cuesta mantener hábitos saludables porque se siente agotada y desorganizada. Quiere registrar cómo duerme, su nivel de ansiedad antes de exámenes, cuánta agua toma por día, entre otras cosas. Le interesa la aplicación porque es intuitiva y le permite visualizar sus progresos mensuales sin tener que armar nada manualmente. La motiva ver estadísticas que la ayuden a entender mejor cómo se siente y qué puede cambiar.
+Sofía cursa materias muy demandantes y, al mismo tiempo, trabaja medio tiempo. Le cuesta mantener hábitos saludables porque se siente agotada y desorganizada. Quiere registrar cómo duerme, cuánta agua toma por día, sus pasos diarios. Le interesa la aplicación porque es intuitiva y le permite visualizar sus progresos mensuales sin tener que armar nada manualmente. La motiva ver estadísticas que la ayuden a entender mejor cómo se siente y qué puede cambiar. Tiene conocimientos básicos de cómo usar una aplicación, ya que utiliza muchas apps diariamente. Accedería a la app principalmente desde desktop ya que utiliza su computadora para estudiar y es más práctico en su situación pero también puede acceder desde mobile cuando quiera.
+
 
 2. _Julián, 17 años - Estudiante de secundaria_
 
-Julián es un adolescente que está empezando a interesarse por la organización personal y el bienestar. Ve muchos contenidos sobre productividad en redes sociales y quiere implementar cambios en su rutina, pero no sabe por dónde empezar. Encuentra en esta app una herramienta simple para empezar a registrar cómo se siente cada día, qué hábitos quiere incorporar (como dormir más o hacer ejercicio) y le gusta que puede personalizarla según lo que quiere seguir.
+Julián es un adolescente que está empezando a interesarse por la organización personal y el bienestar. Ve muchos contenidos sobre productividad en redes sociales y quiere implementar cambios en su rutina, pero no sabe por dónde empezar. Encuentra en esta app una herramienta simple para empezar a registrar cómo se siente cada día, qué hábitos quiere incorporar (como dormir más o hacer ejercicio) y le gusta que puede personalizarla según lo que quiere seguir. Tiene conocimientos básicos de cómo usar la app porque utiliza diariamente muchas aplicaciones web, accedería desde mobile ya que utiliza mucho su celular.
+
 
 3. _Martina, 29 años - Profesional freelance_
 
-Martina trabaja desde su casa como diseñadora gráfica. Últimamente se siente estresada y desmotivada. Quiere entender mejor cómo influye su estado de ánimo en su productividad. También le interesa registrar cuántas horas duerme, su nivel de energía y si logra desconectarse del trabajo. La app le resulta útil porque le permite ver un resumen mensual de cómo se sintió, con datos visuales y sin tener que escribir largos textos.
+Martina trabaja desde su casa como diseñadora gráfica. Últimamente se siente estresada y desmotivada. Quiere entender mejor cómo influye su estado de ánimo en su productividad. También le interesa registrar cuántas horas duerme, su nivel de energía y si logra desconectarse del trabajo. La app le resulta útil porque le permite ver un resumen mensual de cómo se sintió, con datos visuales y sin tener que escribir largos textos. Tiene conocimientos necesarios para manejar la app y accedería principalmente desde desktop ya que utiliza la computadora gran parte de su día.
 
 ### Escenarios de uso:
 
-**Escenario de uso**: Seguimiento de sueño. La necesidad usuario para utilizar la aplicación es para mejorar la calidad del sueño identificando cuántas horas duerme y cómo se siente al día siguiente.
-Los pasos para resolver la necesidad en la app:
-
-1- Abrir la app y seleccionar “Registrar sueño”.
-
-2- Ingresar horas dormidas y calidad del descanso.
-
-3- Agregar notas sobre factores que influyeron (si lo desea).
-
-4- Revisar estadísticas mensuales. 
-
-5- Implementar mejoras en la rutina.
+Escenario de uso 1: Seguimiento de sueño. La necesidad del usuario para utilizar la aplicación es para mejorar la calidad del sueño identificando cuántas horas duerme y cómo se siente al día siguiente. Los pasos para resolver la necesidad en la app:
+1- El usuario ingresa al sitio web
+2- Selecciona “Registrar sueño”.
+3- Visualiza la sección de registrar sueño
+4- Ingresar horas dormidas y calidad del descanso.
+5- Agregar notas sobre factores que influyeron (si lo desea).
+6- Visualiza un gráfico de barras con las horas dormidas cada día de la semana.
 
 
-**Escenario de uso**: Control de hábitos saludables. Con el objetivo de cumplir metas diarias como tomar agua, hacer ejercicio y reducir el estrés para mejorar la salud y la energía.
-Los pasos para resolver la necesidad en la app:
+Escenario de uso 2: Control de hábitos saludables. Con el objetivo de cumplir metas diarias como tomar agua, hacer ejercicio y reducir el estrés para mejorar la salud y la energía. Los pasos para resolver la necesidad en la app:
+1- El usuario ingresa al sitio web.
+2- Selecciona “Hábitos”
+3- Configura los hábitos que desea.
+4- Selecciona el agua.
+5- Agrega la meta de 2.5 litros diarios.
+6- Marca cada vez que cumple el objetivo diario.
+7- Consulta una barra de progreso diaria y un gráfico de línea que muestra la evolución semanal de la ingesta de agua.
 
-1- Configurar los hábitos a seguir en la sección “Hábitos”.
 
-2- Marcar cada vez que se cumpla un hábito durante el día.
+Escenario de uso 3: Visualización de progreso. Con la motivación de identificar variaciones en el seguimiento diario del usuario con los hábitos creados para observar que mejorar y mantener para el mes siguiente. Los pasos para resolver la necesidad en la app:
+1- El usuario ingresa a la web.
+2- Selecciona la parte de “Progreso”
+3- Visualiza un gráfico comparativo que muestra la relación entre horas de sueño y ejercicio físico o la relación entre horas de sueño de semanas anteriores y la actual. 
+4- Toma decisiones para mejorar el bienestar emocional.
 
-3- Visualizar progreso diario.
 
-4- Revisar estadísticas semanales o mensuales. 
-
-5- Ajustar objetivos según los resultados.
-
-**Escenario de uso**: Registro y análisis del estado de ánimo. Con la motivación de identificar variaciones en el estado de ánimo y factores que lo influyen para mejorar el bienestar emocional.
-Los pasos para resolver la necesidad en la app:
-
-1- Ingresar a la sección “Estado de ánimo” las veces que sea necesario en el día.
-
-2- Seleccionar un icono/emoji y agregar una descripción del estado de ánimo.
-
-3- Consultar gráficos mensuales con evolución y correlaciones.
-
-4- Tomar decisiones para mejorar el bienestar emocional. 
 
 
 

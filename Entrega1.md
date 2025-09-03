@@ -116,32 +116,58 @@ Martina trabaja desde su casa como diseñadora gráfica. Últimamente se siente 
 
 ### Escenarios de uso:
 
-Escenario de uso 1: Seguimiento de sueño. 
+Escenario de uso 1: 
+
+_Seguimiento de sueño. _
+
 La necesidad del usuario para utilizar la aplicación es para mejorar la calidad del sueño identificando cuántas horas duerme y cómo se siente al día siguiente. Los pasos para resolver la necesidad en la app:
+
 1- El usuario ingresa al sitio web
+
 2- Selecciona “Registrar sueño”.
+
 3- Visualiza la sección de registrar sueño
+
 4- Ingresar horas dormidas y calidad del descanso.
+
 5- Agregar notas sobre factores que influyeron (si lo desea).
+
 6- Visualiza un gráfico de barras con las horas dormidas cada día de la semana.
 
 
-Escenario de uso 2: Control de hábitos saludables. 
+Escenario de uso 2: 
+
+_Control de hábitos saludables. _
+
 Con el objetivo de cumplir metas diarias como tomar agua, hacer ejercicio y reducir el estrés para mejorar la salud y la energía. Los pasos para resolver la necesidad en la app:
+
 1- El usuario ingresa al sitio web.
+
 2- Selecciona “Hábitos”
+
 3- Configura los hábitos que desea.
+
 4- Selecciona el agua.
+
 5- Agrega la meta de 2.5 litros diarios.
+
 6- Marca cada vez que cumple el objetivo diario.
+
 7- Consulta una barra de progreso diaria y un gráfico de línea que muestra la evolución semanal de la ingesta de agua.
 
 
-Escenario de uso 3: Visualización de progreso. 
+Escenario de uso 3: 
+
+_Visualización de progreso. _
+
 Con la motivación de identificar variaciones en el seguimiento diario del usuario con los hábitos creados para observar que mejorar y mantener para el mes siguiente. Los pasos para resolver la necesidad en la app:
+
 1- El usuario ingresa a la web.
+
 2- Selecciona la parte de “Progreso”
+
 3- Visualiza un gráfico comparativo que muestra la relación entre horas de sueño y ejercicio físico o la relación entre horas de sueño de semanas anteriores y la actual. 
+
 4- Toma decisiones para mejorar el bienestar emocional.
 
 
